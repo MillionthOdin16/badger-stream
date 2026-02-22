@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --burrow: #0a0a0a;
+  --burrow-light: #111111;
+  --text: #e5e5e5;
+  --text-dim: #737373;
+  --ochre: #c4a35a;
+  --ochre-dim: #8b7355;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--burrow);
+}
+
+body {
+  font-family: 'Crimson Text', Georgia, serif;
+  background: var(--burrow);
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 18px;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--ochre);
+  color: var(--burrow);
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.85em;
+}
+
+.text-ochre { color: var(--ochre); }
+.text-dim { color: var(--text-dim); }
+.bg-burrow { background: var(--burrow); }
+.bg-burrow-light { background: var(--burrow-light); }
+
+a {
+  color: var(--ochre);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+a:hover {
+  border-bottom-color: var(--ochre);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--burrow);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--burrow-light);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ochre-dim);
+}
